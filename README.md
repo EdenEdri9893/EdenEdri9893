@@ -1,16 +1,41 @@
-## Hi there 👋
+<p align="center"><img src="./assets/banner.svg" alt="Eden Edri | Computer Science Student" width="100%"></p>
 
-<!--
-**EdenEdri9893/EdenEdri9893** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+I'm a second-year B.Sc. Computer Science student at Bar-Ilan University, interested in software engineering, cybersecurity, and machine learning. I enjoy turning theoretical concepts into practical systems, exploring how software works under the hood, and building projects that combine algorithms, backend development, and security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| Programming | C, Python, Java, JavaScript, SML |
+| Backend & databases | Node.js, Express, MongoDB, MySQL, SQL |
+| Development tools | Git, GitHub, Linux, WSL, Docker |
+| Core concepts | Data structures, algorithms, operating systems, OOP, cryptography, machine learning |
+
+## Selected projects
+
+### Browser Fingerprint Engine
+An experimental browser-profile recognition system that combines browser telemetry, SHA-256 hashing, and weighted similarity scoring to study how browser profiles change over time. Built with a Node.js backend and MongoDB persistence.
+
+**Skills:** JavaScript · Node.js · Express · MongoDB · Hashing · Similarity algorithms
+
+### SecureIoT Firmware Simulator
+A simulator of secure firmware updates, with a vendor server that generates update packages and a C client that verifies integrity and authenticity before accepting an update. Includes tests for tampered and forged packages.
+
+**Skills:** C · Node.js · OpenSSL · SHA-256 · HMAC · Security testing
+
+### Relational Database Projects
+Designed relational schemas and implemented SQL queries and Python scripts for database creation, data manipulation, and reporting, using MySQL in a Docker environment.
+
+**Skills:** Python · SQL · MySQL · Docker · Relational modeling
+
+## Currently exploring
+
+- Machine learning and malicious URL classification
+- Systems programming and concurrency
+- Secure software design and algorithm evaluation
+
+---
+
+<p align="center"><em>Learning by building, testing, and improving.</em></p>
