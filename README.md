@@ -8,10 +8,14 @@ I'm a second-year B.Sc. Computer Science student at Bar-Ilan University, interes
 
 | Area | Technologies |
 | :--- | :--- |
-| Programming | C, Python, Java, JavaScript, SML |
-| Backend & databases | Node.js, Express, MongoDB, MySQL, SQL |
-| Development tools | Git, GitHub, Linux, WSL, Docker |
-| Core concepts | Data structures, algorithms, operating systems, OOP, cryptography, machine learning |
+| Programming languages | C, C++, Python, Java, JavaScript, x86-64 Assembly, SML, SQL |
+| Web & frameworks | React, Node.js, Express.js, RESTful APIs |
+| Databases | MongoDB, MySQL, relational modeling |
+| Systems & environments | Linux (Ubuntu), Windows, WSL, Docker |
+| Development & testing | Git, GitHub, GoogleTest |
+| Security & cryptography | OpenSSL EVP API, SHA-256, HMAC-SHA256 |
+| AI-assisted development | OpenAI Codex, Claude |
+| Computer science fundamentals | Data structures, algorithms, operating systems, concurrency, OOP, machine learning |
 
 ## Selected projects
 
