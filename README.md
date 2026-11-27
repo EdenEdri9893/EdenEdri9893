@@ -25,10 +25,10 @@ A simulator of secure firmware updates, with a vendor server that generates upda
 
 **Skills:** C · Node.js · OpenSSL · SHA-256 · HMAC · Security testing
 
-### Relational Database Projects
-Designed relational schemas and implemented SQL queries and Python scripts for database creation, data manipulation, and reporting, using MySQL in a Docker environment.
+### Wolt Application Simulator — Team Project
+A full-stack food-ordering application inspired by Wolt, combining a C++ core server, a Node.js REST API, a React frontend, and MongoDB. Contributed to backend command logic, automated tests, and frontend registration and sign-in flows in a collaborative development environment.
 
-**Skills:** Python · SQL · MySQL · Docker · Relational modeling
+**Skills:** C++ · JavaScript · React · Node.js · REST APIs · MongoDB · Docker · GoogleTest · Git
 
 ## Currently exploring
 
