@@ -34,11 +34,6 @@ A full-stack food-ordering application inspired by Wolt, combining a C++ core se
 
 **Skills:** C++ · JavaScript · React · Node.js · REST APIs · MongoDB · Docker · GoogleTest · Git
 
-## Currently exploring
-
-- Machine learning and malicious URL classification
-- Systems programming and concurrency
-- Secure software design and algorithm evaluation
 
 ---
 
