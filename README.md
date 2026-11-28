@@ -2,7 +2,7 @@
 
 ## About me
 
-I'm a second-year B.Sc. Computer Science student at Bar-Ilan University, interested in software engineering, cybersecurity, and machine learning. I enjoy turning theoretical concepts into practical systems, exploring how software works under the hood, and building projects that combine algorithms, backend development, and security.
+I'm a second-year B.Sc. Computer Science student at Bar-Ilan University, passionate about software engineering, full-stack development, and algorithmic problem-solving, with a growing interest in machine learning and cybersecurity.
 
 ## Technical toolkit
 
